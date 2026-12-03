@@ -15,7 +15,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-import durham_small_homes as dsh  # noqa: E402
+from helpers import durham_small_homes as dsh  # noqa: E402
 
 
 class Definitions(unittest.TestCase):
@@ -51,7 +51,7 @@ class SpatialStats(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         import h3
-        import durham_devmodel as M
+        from helpers import durham_devmodel as M
         cls.M = M
         centre = h3.latlng_to_cell(35.99, -78.90, 9)
         cls.cells = sorted(h3.grid_disk(centre, 8))
@@ -83,7 +83,7 @@ class SpatialStats(unittest.TestCase):
 
 class Gtfs(unittest.TestCase):
     def test_clean_gtfs_drops_empty_tables(self):
-        import durham_access as acc
+        from helpers import durham_access as acc
         with tempfile.TemporaryDirectory() as d:
             src = Path(d) / "feed.zip"
             with zipfile.ZipFile(src, "w") as z:

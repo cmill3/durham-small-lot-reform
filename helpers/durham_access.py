@@ -28,7 +28,7 @@ are what matter here, so this understates access a little, equally for every gro
 
 Requires Java 21 (openjdk@21) and r5py; see README.
 
-    python durham_access.py          # builds cache/access.parquet
+    python -m helpers.durham_access          # builds cache/access.parquet
 """
 import os
 import subprocess
@@ -40,9 +40,9 @@ import pandas as pd
 import h3
 import requests
 
-import durham_small_homes as dsh
+from helpers import durham_small_homes as dsh
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parents[1]   # repo root
 OSM_STATE = dsh.DATA / "osm" / "north-carolina-latest.osm.pbf"
 OSM_CLIP = dsh.DATA / "osm" / "triangle.osm.pbf"
 TRIANGLE_BBOX = (-79.35, 35.55, -78.45, 36.30)        # Durham, Orange, Chatham (north), Wake (west)

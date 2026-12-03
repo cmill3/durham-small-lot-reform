@@ -20,10 +20,10 @@ The analysis supports a two-part article series. Every number in the Durham arti
 
 | Method | Where |
 |---|---|
-| Permit → parcel spatial join; reconciling city permit and county assessor records | `durham_small_homes.py` (`load_permit_sales`, `load_permit_parcels`) |
-| Stacked ring difference-in-differences for spillovers onto nearby home prices | `durham_small_homes.py` (`ring_stack`, `ring_did`); notebook §24–28 |
-| Multimodal travel times (OSM + two GTFS feeds) with r5py; jobs reachable in 30/45 min | `durham_access.py`; `durham_access_model.ipynb` §1 |
-| H3 hexagon development model: negative binomial and gradient boosting, **spatial cross-validation**, Moran's I and LISA | `durham_devmodel.py`; `durham_access_model.ipynb` §2 |
+| Permit → parcel spatial join; reconciling city permit and county assessor records | `helpers/durham_small_homes.py` (`load_permit_sales`, `load_permit_parcels`) |
+| Stacked ring difference-in-differences for spillovers onto nearby home prices | `helpers/durham_small_homes.py` (`ring_stack`, `ring_did`); notebook §24–28 |
+| Multimodal travel times (OSM + two GTFS feeds) with r5py; jobs reachable in 30/45 min | `helpers/durham_access.py`; `durham_access_model.ipynb` §1 |
+| H3 hexagon development model: negative binomial and gradient boosting, **spatial cross-validation**, Moran's I and LISA | `helpers/durham_devmodel.py`; `durham_access_model.ipynb` §2 |
 | Lot-splitting capacity from parcel geometry, building outlines and street frontage | `arlington_analysis/capacity.py` |
 | Residual land value pro forma, validated against actual teardowns (AUC 0.78) | `arlington_analysis/proforma.py` |
 | Backtest: the Arlington forecast method run on pre-2020 Durham data | `arlington_analysis/durham_backtest.py` |
@@ -31,12 +31,13 @@ The analysis supports a two-part article series. Every number in the Durham arti
 ## Repo layout
 
 ```
-durham_small_homes.py        Durham data pipeline: permits, parcels, sales, Census, transit, AMI, value per acre, spillovers
 durham_small_homes.ipynb     Part 1: production, location, prices, affordability, value per acre, spillovers (§1–35)
-durham_access.py             r5py travel-time access to jobs and transit
-durham_devmodel.py           Hexagon model of where small-lot development happens
 durham_access_model.ipynb    Part 2: accessibility and the development model
-chart_style.py               Shared palette and matplotlib settings
+helpers/                     Python modules the Durham notebooks import
+  durham_small_homes.py        data pipeline: permits, parcels, sales, Census, transit, AMI, value per acre, spillovers
+  durham_access.py             r5py travel-time access to jobs and transit
+  durham_devmodel.py           hexagon model of where small-lot development happens
+  chart_style.py               shared palette and matplotlib settings
 DATA_GUIDE.md                Every number in the Durham article, traced to code
 arlington_analysis/          Arlington capacity, pro forma, forecast and Durham backtest (own README)
 docs/                        Arlington forecast plan

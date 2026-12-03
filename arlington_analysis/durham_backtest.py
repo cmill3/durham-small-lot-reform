@@ -32,8 +32,8 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))           # durham_small_homes lives one folder up
-import durham_small_homes as D                  # noqa: E402
+sys.path.insert(0, str(HERE.parent))           # repo root, for the helpers package
+from helpers import durham_small_homes as D     # noqa: E402
 
 ELIGIBLE_ZONES = ["RU-5", "RU-5(2)", "RU-M", "RS-M", "RS-8"]
 FIT_YEARS = (2015, 2019)

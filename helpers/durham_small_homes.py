@@ -89,11 +89,11 @@ divided by parcel acres, and property tax per acre at the 2025-26 rates, for
 new small houses on small lots vs. standard single-family homes.
 
 Usage:
-  python durham_small_homes.py            # writes permit + completion CSVs to ./outputs/
-  python durham_small_homes.py --refresh  # rebuild the cached permit table
+  python -m helpers.durham_small_homes            # writes permit + completion CSVs to ./outputs/
+  python -m helpers.durham_small_homes --refresh  # rebuild the cached permit table
 
 In a notebook:
-  import durham_small_homes as dsh
+  from helpers import durham_small_homes as dsh
   new = dsh.load_new_residential()
   yearly = dsh.yearly_summary(new)
   completed = dsh.completion_summary(new)
@@ -117,7 +117,7 @@ import pandas as pd
 # =============================================================================
 # CONFIG
 # =============================================================================
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parents[1]   # repo root
 DATA = Path(os.environ.get("DURHAM_REFORM_DATA", BASE / "data"))   # raw inputs; see data/README.md
 PERMITS_GEOJSON = DATA / "durham" / "All_Building_Permits.geojson"
 CACHE = BASE / "cache"

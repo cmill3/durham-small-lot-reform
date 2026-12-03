@@ -14,13 +14,13 @@ The code looks for the files below in `data/`. Set the `DURHAM_REFORM_DATA` envi
 | `GTFS_GoTriangle.zip` | [GoTriangle GTFS](https://gotriangle.tripsparkhost.com/gtfs/Realtime/google_transit.zip) | "2026-08 service V1" (2026-08-02 to 2027-02-13) | `c54dd7d847f37d28242902167146ecf0` |
 | `LODES_nc_wac_S000_JT00_2024.csv.gz` | [LEHD LODES 8](https://lehd.ces.census.gov/data/lodes/LODES8/nc/wac/), NC workplace area characteristics, all jobs, 2024 | 2024 | `03f46f2f5f9675e0d8f73a9792d6bd5b` |
 | `osm/north-carolina-latest.osm.pbf` | [Geofabrik](https://download.geofabrik.de/north-america/us/north-carolina.html) OpenStreetMap extract | 2026-12-02 | `5762b9819a5bc625bf009194b96cb616` |
-| `osm/triangle.osm.pbf` | Made by `durham_access.clip_osm()` with osmium-tool | — | — |
+| `osm/triangle.osm.pbf` | Made by `helpers.durham_access.clip_osm()` with osmium-tool | — | — |
 
 The code also downloads these on first run and caches them in `cache/`:
 - ACS 2020–24 tract population, land area and median household income (Census API; needs a free key in `CENSUS_API_KEY`).
 - Tract boundaries and 2020 Census block points (TIGERweb).
 
-HUD income limits, Freddie Mac mortgage rates and the 2025–26 tax rates are written into `durham_small_homes.py` as constants, with their sources.
+HUD income limits, Freddie Mac mortgage rates and the 2025–26 tax rates are written into `helpers/durham_small_homes.py` as constants, with their sources.
 
 ## Arlington (`arlington_analysis/` only)
 

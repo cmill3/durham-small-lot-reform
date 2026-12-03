@@ -41,7 +41,7 @@ Models
 Caveats: the 2025 land values and the 2020-24 ACS partly postdate the reform, so they can
 reflect development as well as attract it; the model describes association, not cause.
 
-    python durham_devmodel.py
+    python -m helpers.durham_devmodel
 """
 from pathlib import Path
 
@@ -51,8 +51,8 @@ import numpy as np
 import pandas as pd
 from shapely.geometry import Polygon
 
-import durham_access as acc
-import durham_small_homes as dsh
+from helpers import durham_access as acc
+from helpers import durham_small_homes as dsh
 
 H3_RES = 9
 CV_RES = 7

@@ -1,7 +1,7 @@
 # Rebuild everything:   make setup data all
 # Individual steps:     make access | model | notebooks | test
 PY ?= .venv/bin/python
-# r5py needs Java 21: durham_access finds Homebrew openjdk@21, or set R5PY_JAVA_HOME
+# r5py needs Java 21: helpers/durham_access.py finds Homebrew openjdk@21, or set R5PY_JAVA_HOME
 
 NOTEBOOKS = durham_small_homes.ipynb durham_access_model.ipynb \
             arlington_analysis/arlington_baseline.ipynb arlington_analysis/durham_backtest.ipynb \
@@ -18,10 +18,10 @@ data:                        ## download raw inputs (see data/README.md)
 	$(PY) scripts/fetch_data.py
 
 access:                      ## r5py travel times -> cache/access.parquet
-	$(PY) durham_access.py
+	$(PY) -m helpers.durham_access
 
 model:                       ## hexagon development model -> outputs/model/
-	$(PY) durham_devmodel.py
+	$(PY) -m helpers.durham_devmodel
 
 notebooks:                   ## execute every notebook in place
 	$(PY) scripts/run_notebooks.py $(NOTEBOOKS)
