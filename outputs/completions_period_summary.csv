@@ -1,0 +1,5 @@
+,sf_completed,sf_small_house_completed,pct_small_house,pct_small_lot,sf_heated_p10,sf_heated_median,adu_completed,duplex_units_completed,small_format_completed
+Baseline 2015-19,1116.8,32.0,2.9,8.0,1545.8,2394.7,2.4,4.6,39.0
+Ramp-up 2020-21,1023.5,43.5,4.4,14.5,1530.0,2264.2,5.0,13.5,62.0
+Post-reform 2022-25,934.2,90.0,9.9,22.8,1473.2,2305.9,34.5,67.2,191.8
+Change (post vs baseline),-182.5,58.0,7.0,14.8,-72.6,-88.8,32.1,62.6,152.8

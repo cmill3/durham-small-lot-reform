@@ -1,0 +1,4 @@
+vpa_group,parcels,median_acres,median_value,median_value_per_acre,aggregate_value_per_acre,homes_per_acre,median_tax,median_tax_per_acre,aggregate_tax_per_acre
+New houses (built 2020-25),932,0.19,2040750.0,10505142.34,9718249.61,4.75,21489.1,110619.15,102333.17
+"Existing houses, same neighborhoods",23403,0.17,1082500.0,6162288.0,5787019.64,5.0,11398.72,64888.89,60937.32
+"Existing houses, all",24492,0.17,1069200.0,6114892.6,5757462.35,5.01,11258.68,64389.82,60626.08

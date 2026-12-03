@@ -1,0 +1,4 @@
+series,morans_i,p_value
+Small-lot houses per hex,0.2606,0.001
+Negative binomial residuals (spatial CV),0.246,0.001
+Gradient boosting residuals (spatial CV),0.1285,0.001

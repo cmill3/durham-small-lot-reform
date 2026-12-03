@@ -1,0 +1,9 @@
+scenario,rule,adoption,split lots,small houses (teardown),cottages,small-format homes,net new homes,homes per split lot,added tax/yr 2035 ($M)
+low,original,0.185,0,0,127,127,127,3.0,1.2
+low,updated,0.171,0,0,136,136,136,3.0,1.2
+central,original,0.097,154,405,143,547,393,2.63,4.1
+central,updated,0.071,172,500,144,644,471,2.9,4.7
+backtest-adjusted,original,0.08,243,586,122,708,465,2.41,5.9
+backtest-adjusted,updated,0.073,265,738,122,860,595,2.79,7.1
+high,original,1.0,3928,9544,835,10379,6450,2.43,82.2
+high,updated,1.0,4798,13438,711,14149,9350,2.8,112.1

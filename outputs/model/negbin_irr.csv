@@ -1,0 +1,18 @@
+,irr_per_sd,ci_low,ci_high,p
+Median lot size,0.443,0.181,1.085,0.075
+Miles to downtown,0.449,0.2,1.009,0.053
+Building-to-land value ratio,0.597,0.275,1.296,0.192
+"Share of lots ≥ 4,000 sq ft",0.662,0.476,0.92,0.014
+Land value per sq ft,0.76,0.53,1.089,0.135
+Tract population density,0.77,0.565,1.05,0.099
+Jobs within 45 min by transit,1.081,0.715,1.635,0.711
+"Small-format permits 2015–19, neighbouring hexes",1.086,0.911,1.296,0.358
+"Share of lots ≥ 10,000 sq ft",1.089,0.592,2.004,0.784
+Small-format permits 2015–19,1.134,0.956,1.344,0.15
+Tract median income,1.148,0.693,1.904,0.592
+Zoned RS-M,1.172,0.77,1.784,0.459
+Walk minutes to a stop,1.206,0.567,2.564,0.627
+Zoned RS-20 / RR,2.022,0.471,8.675,0.343
+"Zoned RU-5 / RU-M, neighbouring hexes",2.268,1.351,3.809,0.002
+Zoned RU-5 / RU-M,7.115,2.1,24.105,0.002
+Zoned RS-8 / RS-10,8.002,2.133,30.017,0.002

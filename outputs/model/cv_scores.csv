@@ -1,0 +1,5 @@
+folds,model,deviance explained (D²),rank correlation,% of houses in top-10% hexes
+spatial (H3 res-7 blocks),Negative binomial,0.239,0.356,36.994
+spatial (H3 res-7 blocks),Gradient boosting,0.111,0.375,49.711
+random,Negative binomial,0.333,0.381,41.908
+random,Gradient boosting,0.24,0.389,57.514

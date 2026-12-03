@@ -1,0 +1,21 @@
+# raw inputs (see data/README.md) and rebuildable caches
+data/*
+!data/README.md
+cache/
+arlington_analysis/cache/
+.venv/
+venv/
+
+# parcel-level outputs: rebuildable, and they identify individual properties
+outputs/completed_homes_with_sales.csv
+arlington_analysis/outputs/feasibility_parcels_*.csv
+arlington_analysis/outputs/large_lots_10k_plus.csv
+arlington_analysis/outputs/bungalow_il_ratio.csv
+arlington_analysis/outputs/splittable_lots_transit.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.claude/

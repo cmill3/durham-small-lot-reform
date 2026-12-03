@@ -1,0 +1,6 @@
+group,median_il,p25,p75,houses
+"Older houses, ≤2,000 sq ft
+(the houses on the map)",0.231,0.162,0.326,13694
+"Older houses, 2,000–3,000 sq ft",0.505,0.384,0.651,6718
+"Older houses, over 3,000 sq ft",0.817,0.633,1.013,1866
+New houses built 2010+,1.347,1.139,1.6,2620

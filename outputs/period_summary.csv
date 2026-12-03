@@ -1,0 +1,5 @@
+,sf_permits,sf_small_house,pct_small_house,pct_small_lot,sf_heated_p10,sf_heated_median,adu_permits,duplex_units,small_format_units,townhouse_heated_median
+Baseline 2015-19,1154.8,33.6,2.9,8.5,1555.4,2380.0,3.0,7.0,43.6,1856.0
+Ramp-up 2020-21,1065.5,62.5,5.9,16.5,1442.0,2242.5,8.5,17.0,88.0,1930.5
+Post-reform 2022-25,938.5,111.2,11.9,25.1,1455.2,2326.6,48.0,81.0,240.2,1840.0
+Change (post vs baseline),-216.3,77.6,9.0,16.6,-100.2,-53.4,45.0,74.0,196.6,-16.0

@@ -1,0 +1,19 @@
+rule,costs,prices,splittable,3-lot lots,split wins,3-lot split wins,best: tear down + small,best: keep + cottage
+"Original (2,000 sq ft, street frontage only)",revealed,central,20004,6824,9283,6055,7887,2454
+"Original (2,000 sq ft, street frontage only)",revealed,townhouse discount,20004,6824,2989,2989,2046,3308
+"Original (2,000 sq ft, street frontage only)",revealed,no discount,20004,6824,16862,6713,15277,1814
+"Original (2,000 sq ft, street frontage only)",midpoint,central,20004,6824,2522,2406,1738,3319
+"Original (2,000 sq ft, street frontage only)",midpoint,townhouse discount,20004,6824,65,62,49,3070
+"Original (2,000 sq ft, street frontage only)",midpoint,no discount,20004,6824,8093,5783,6738,2596
+"Original (2,000 sq ft, street frontage only)",consultant,central,20004,6824,106,100,75,2769
+"Original (2,000 sq ft, street frontage only)",consultant,townhouse discount,20004,6824,6,4,6,757
+"Original (2,000 sq ft, street frontage only)",consultant,no discount,20004,6824,2087,1928,1463,3296
+"Updated (1,750 sq ft + shared drive)",revealed,central,20666,15293,14162,13042,12163,2513
+"Updated (1,750 sq ft + shared drive)",revealed,townhouse discount,20666,15293,4642,4642,3316,3710
+"Updated (1,750 sq ft + shared drive)",revealed,no discount,20666,15293,19066,14993,18043,1099
+"Updated (1,750 sq ft + shared drive)",midpoint,central,20666,15293,3470,3401,2450,3721
+"Updated (1,750 sq ft + shared drive)",midpoint,townhouse discount,20666,15293,84,83,61,3426
+"Updated (1,750 sq ft + shared drive)",midpoint,no discount,20666,15293,12422,11685,10370,2800
+"Updated (1,750 sq ft + shared drive)",consultant,central,20666,15293,146,140,105,3073
+"Updated (1,750 sq ft + shared drive)",consultant,townhouse discount,20666,15293,6,6,5,836
+"Updated (1,750 sq ft + shared drive)",consultant,no discount,20666,15293,2700,2623,1915,3685
